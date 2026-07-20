@@ -33,3 +33,26 @@ A secure backend application built using **Spring Boot**, **Spring Security**, *
 | Validation | Jakarta Bean Validation |
 | Version Control | Git & GitHub |
 | IDE | IntelliJ IDEA / Eclipse |
+
+---
+
+## 🏗️ System Architecture
+
+```text
+                    Client (Postman / Frontend)
+                              │
+                              ▼
+                     Spring Boot REST API
+                              │
+            ┌─────────────────┴─────────────────┐
+            ▼                                   ▼
+     Spring Security                    Business Logic
+       (JWT Auth)                        (Services)
+            │                                   │
+            └─────────────────┬─────────────────┘
+                              ▼
+                    Spring Data JPA (Hibernate)
+                              │
+                              ▼
+                           MySQL Database
+```
